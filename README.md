@@ -1,1 +1,1 @@
-# jsx-email-issue-repro
+# email-project
